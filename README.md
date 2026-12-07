@@ -143,6 +143,11 @@ If you use this code or dataset, please cite:
 
 The full reference (volume, DOI) will be added after publication.
 
+## Funding
+
+This work was funded by Dr. Meh Jabeen, School of Electronic and Communication Engineering,
+Quanzhou University of Information Engineering, Quanzhou 362000, China.
+
 ## License & Contribution Guidelines
 
 - Code: [MIT License](LICENSE).
