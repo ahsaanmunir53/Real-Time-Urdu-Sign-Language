@@ -30,7 +30,8 @@ augmentation reaches 88.86%.
 - All data in this repository is in open, readable formats: keypoints and labels are CSV,
   metadata is CSV, and the binary model files have readable copies in
   [`models/readable/`](models/readable) (see below).
-- **The complete dataset will be made available on acceptance of the paper.**
+- **The complete self-curated dataset** (keypoints of all 1,795 clips as CSV, plus `metadata.csv`)
+  is published on Zenodo: [10.5281/zenodo.24916763](https://doi.org/10.5281/zenodo.24916763).
 - Collection protocol, file format and the full class list are in [DATASET.md](DATASET.md).
 
 ## Code Information

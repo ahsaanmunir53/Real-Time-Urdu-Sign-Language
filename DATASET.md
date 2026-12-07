@@ -3,7 +3,7 @@
 Public Urdu Sign Language data for isolated words is very limited, so we recorded our own
 dataset for this study. This repository contains a **sample of 15 clips** (one clip each
 from 15 different signs) so that reviewers can see the format and quality of the data.
-**The complete dataset will be made available on acceptance of the paper.**
+**The complete dataset is published on Zenodo: [10.5281/zenodo.24916763](https://doi.org/10.5281/zenodo.24916763).**
 
 ## Overview
 
@@ -89,8 +89,15 @@ The same list with class indices is in
 
 ## Access to the full dataset
 
-The full dataset (all 1,795 videos and extracted keypoints) will be published with a DOI
-on acceptance of the paper. Until then it is available to the editor and reviewers on request.
+The keypoints of all 1,795 clips are published on Zenodo as CSV:
+[10.5281/zenodo.24916763](https://doi.org/10.5281/zenodo.24916763).
+
+- `metadata.csv`: one row per clip (clip ID, Urdu label, Roman transliteration, English meaning,
+  keypoint file, original file name).
+- `keypoints/<word>/<word>_NNNN.csv`: one clip, 30 rows x 258 columns, same layout as the sample above.
+
+All clips were recorded by the authors for this study; no third-party data is included.
+The notebook [`tools/export_dataset_csv.ipynb`](tools/export_dataset_csv.ipynb) produced these files.
 
 ## License
 
