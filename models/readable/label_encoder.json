@@ -1,0 +1,203 @@
+{
+ "num_classes": 33,
+ "classes": [
+  {
+   "index": 0,
+   "label_urdu": "انتہائی",
+   "label_roman": "intehai",
+   "meaning_en": "extreme"
+  },
+  {
+   "index": 1,
+   "label_urdu": "اچھا",
+   "label_roman": "acha",
+   "meaning_en": "good"
+  },
+  {
+   "index": 2,
+   "label_urdu": "اہم",
+   "label_roman": "ahem",
+   "meaning_en": "important"
+  },
+  {
+   "index": 3,
+   "label_urdu": "بھاری",
+   "label_roman": "bhari",
+   "meaning_en": "heavy"
+  },
+  {
+   "index": 4,
+   "label_urdu": "تیار",
+   "label_roman": "tayyar",
+   "meaning_en": "ready"
+  },
+  {
+   "index": 5,
+   "label_urdu": "تیز",
+   "label_roman": "tez",
+   "meaning_en": "fast"
+  },
+  {
+   "index": 6,
+   "label_urdu": "جلدی",
+   "label_roman": "jaldi",
+   "meaning_en": "quickly"
+  },
+  {
+   "index": 7,
+   "label_urdu": "خبردار",
+   "label_roman": "khabardar",
+   "meaning_en": "beware"
+  },
+  {
+   "index": 8,
+   "label_urdu": "خطرناک",
+   "label_roman": "khatarnak",
+   "meaning_en": "dangerous"
+  },
+  {
+   "index": 9,
+   "label_urdu": "خوفناک",
+   "label_roman": "khofnak",
+   "meaning_en": "frightening"
+  },
+  {
+   "index": 10,
+   "label_urdu": "دلچسپ",
+   "label_roman": "dilchasp",
+   "meaning_en": "interesting"
+  },
+  {
+   "index": 11,
+   "label_urdu": "دور",
+   "label_roman": "door",
+   "meaning_en": "far"
+  },
+  {
+   "index": 12,
+   "label_urdu": "دیر سے",
+   "label_roman": "der se",
+   "meaning_en": "late"
+  },
+  {
+   "index": 13,
+   "label_urdu": "ذہین",
+   "label_roman": "zaheen",
+   "meaning_en": "intelligent"
+  },
+  {
+   "index": 14,
+   "label_urdu": "سستا",
+   "label_roman": "sasta",
+   "meaning_en": "cheap"
+  },
+  {
+   "index": 15,
+   "label_urdu": "سمارٹ",
+   "label_roman": "smart",
+   "meaning_en": "smart"
+  },
+  {
+   "index": 16,
+   "label_urdu": "شور",
+   "label_roman": "shor",
+   "meaning_en": "noise"
+  },
+  {
+   "index": 17,
+   "label_urdu": "صحت مند",
+   "label_roman": "sehatmand",
+   "meaning_en": "healthy"
+  },
+  {
+   "index": 18,
+   "label_urdu": "غیر ملکی",
+   "label_roman": "ghair mulki",
+   "meaning_en": "foreign"
+  },
+  {
+   "index": 19,
+   "label_urdu": "لاجواب",
+   "label_roman": "lajawab",
+   "meaning_en": "excellent"
+  },
+  {
+   "index": 20,
+   "label_urdu": "محتاط",
+   "label_roman": "mohtat",
+   "meaning_en": "careful"
+  },
+  {
+   "index": 21,
+   "label_urdu": "محفوظ",
+   "label_roman": "mehfooz",
+   "meaning_en": "safe"
+  },
+  {
+   "index": 22,
+   "label_urdu": "مضحکہ خیز",
+   "label_roman": "mazhaka khez",
+   "meaning_en": "funny"
+  },
+  {
+   "index": 23,
+   "label_urdu": "مہذب",
+   "label_roman": "mohazzab",
+   "meaning_en": "polite"
+  },
+  {
+   "index": 24,
+   "label_urdu": "نہیں",
+   "label_roman": "nahin",
+   "meaning_en": "no"
+  },
+  {
+   "index": 25,
+   "label_urdu": "نیا",
+   "label_roman": "naya",
+   "meaning_en": "new"
+  },
+  {
+   "index": 26,
+   "label_urdu": "پاگل",
+   "label_roman": "pagal",
+   "meaning_en": "crazy"
+  },
+  {
+   "index": 27,
+   "label_urdu": "پرامن",
+   "label_roman": "pur-aman",
+   "meaning_en": "peaceful"
+  },
+  {
+   "index": 28,
+   "label_urdu": "پرجوش",
+   "label_roman": "pur-josh",
+   "meaning_en": "excited"
+  },
+  {
+   "index": 29,
+   "label_urdu": "کم",
+   "label_roman": "kam",
+   "meaning_en": "less"
+  },
+  {
+   "index": 30,
+   "label_urdu": "گونگا",
+   "label_roman": "goonga",
+   "meaning_en": "mute"
+  },
+  {
+   "index": 31,
+   "label_urdu": "ہاں",
+   "label_roman": "haan",
+   "meaning_en": "yes"
+  },
+  {
+   "index": 32,
+   "label_urdu": "ہوشیار",
+   "label_roman": "hoshiyar",
+   "meaning_en": "clever"
+  }
+ ]
+}

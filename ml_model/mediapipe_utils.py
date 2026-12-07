@@ -41,7 +41,7 @@ def extract_keypoints_from_video(video_path, num_frames=30):
     total_frames = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
     print("🎞️ Total frames in video:", total_frames)
 
-    # Agar frames kam hain toh processing rok di jati hai
+    # Stop processing if the video has too few frames
     if total_frames < num_frames:
         print(f"⚠️ Not enough frames ({total_frames}) to extract {num_frames} keypoints.")
         cap.release()

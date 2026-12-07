@@ -5,7 +5,7 @@ const userSchema = new mongoose.Schema({
   email: { type: String, required: true, unique: true },
   phone: { type: String },
   password: { type: String, required: true },
-  isVerified: { type: Boolean, default: false } // Optional: OTP verify hone par true kar dein
+  isVerified: { type: Boolean, default: false } // Optional: set to true once the OTP is verified
 });
 
 module.exports = mongoose.model('User', userSchema);

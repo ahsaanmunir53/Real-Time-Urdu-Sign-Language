@@ -23,9 +23,9 @@ function Login() {
 
     if (response.ok) {
       alert("Login Successful! Welcome " + data.user.name);
-      // Data ko localStorage mein save karein takay user logged-in rahay
+      // Save the data in localStorage so the user stays logged in
       localStorage.setItem("user", JSON.stringify(data.user));
-      window.location.href = "/dashboard"; // Ya jahan aap bhejna chahein
+      window.location.href = "/dashboard"; // Or wherever you want to redirect the user
     } else {
       alert(data.error || "Invalid Credentials");
     }

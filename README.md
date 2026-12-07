@@ -27,6 +27,9 @@ augmentation reaches 88.86%.
 - This repository contains a **sample of 15 clips** (15 different words) in
   [`dataset_sample/`](dataset_sample). Each clip comes as a video, a keypoint CSV and a
   metadata row with the Urdu label, a Roman transliteration and the English meaning.
+- All data in this repository is in open, readable formats: keypoints and labels are CSV,
+  metadata is CSV, and the binary model files have readable copies in
+  [`models/readable/`](models/readable) (see below).
 - **The complete dataset will be made available on acceptance of the paper.**
 - Collection protocol, file format and the full class list are in [DATASET.md](DATASET.md).
 
@@ -42,6 +45,14 @@ training/
 models/
   model_3.keras         best model (Conv1D + BiGRU), input (30, 271), 33 classes
   label_encoder.pkl     class index -> Urdu word
+  readable/             the same content in human- and machine-readable form (no Python pickle needed):
+    label_encoder.csv / .json      class index, Urdu word, Roman transliteration, English meaning
+    model_3_architecture.json      layer-by-layer architecture of model_3.keras
+    model_3_weights.json           all 338,593 trained weights of model_3.keras, by layer
+    model_3_weights_summary.csv    one row per weight tensor (shape, parameter count)
+    model_3_metadata.json          Keras version and save date
+tools/
+  export_readable.py    regenerates models/readable/ from the binary files
 ml_model/               Flask inference API used by the web app (same feature pipeline)
 ml_api_lite/            TensorFlow Lite version of the API for low-memory hosting
 backend/                Node.js / Express API

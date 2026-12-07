@@ -3,12 +3,12 @@
 
 .overlay-content {
   position: absolute;
-  top: 30%; /* Isay thora aur niche kiya hai padding ke liye */
+  top: 30%; /* Moved slightly lower to leave room for padding */
   left: 50%;
   transform: translateX(-50%);
   text-align: center;
-  z-index: 10; /* Navbar se kam par main scene se zyada */
-  pointer-events: none; /* Taake user piche 3D canvas rotate kar saky */
+  z-index: 10; /* Below the navbar but above the main scene */
+  pointer-events: none; /* Lets the user rotate the 3D canvas behind it */
 }
 .main-title {
   font-family: 'Orbitron', sans-serif;

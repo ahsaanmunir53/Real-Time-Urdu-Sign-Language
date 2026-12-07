@@ -1,6 +1,6 @@
 const nodemailer = require('nodemailer');
 
-// Temporary storage (Production mein Redis ya DB use hota hai)
+// Temporary in-memory storage (production would use Redis or a database)
 let otpStore = {}; 
 
 const sendOTP = async (req, res) => {
@@ -25,7 +25,7 @@ const sendOTP = async (req, res) => {
     from: process.env.EMAIL_USER,
     to: email,
     subject: 'Sign Language App - OTP Verification',
-    text: `Aapka OTP code hai: ${otp}. Yeh code 5 minutes ke liye valid hai.`
+    text: `Your OTP code is: ${otp}. This code is valid for 5 minutes.`
   };
 
   try {
@@ -41,7 +41,7 @@ const verifyOTP = (req, res) => {
   const { email, otp } = req.body;
 
   if (otpStore[email] && otpStore[email] === otp) {
-    // Verify hone par store se delete kar dein takay dobara use na ho sake
+    // Delete the OTP from the store once verified so it cannot be reused
     delete otpStore[email]; 
     res.status(200).json({ success: true, message: 'OTP verified' });
   } else {

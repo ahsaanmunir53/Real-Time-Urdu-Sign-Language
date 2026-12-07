@@ -83,6 +83,10 @@ visible in a frame is stored as zeros.
 پاگل (crazy) · پرامن (peaceful) · پرجوش (excited) · کم (less) · گونگا (mute) · ہاں (yes) ·
 ہوشیار (clever)
 
+The same list with class indices is in
+[`models/readable/label_encoder.csv`](models/readable/label_encoder.csv) and
+[`label_encoder.json`](models/readable/label_encoder.json), readable copies of `models/label_encoder.pkl`.
+
 ## Access to the full dataset
 
 The full dataset (all 1,795 videos and extracted keypoints) will be published with a DOI

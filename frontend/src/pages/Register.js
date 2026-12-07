@@ -53,7 +53,7 @@ const handleRegister = async () => {
   }
 
   try {
-    // 1. Pehle OTP verify karein
+    // 1. Verify the OTP first
     const verifyRes = await fetch(`${API}/api/otp/verify`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -65,7 +65,7 @@ const handleRegister = async () => {
       return;
     }
 
-    // 2. Agar OTP sahi hai, toh Registration karein
+    // 2. If the OTP is correct, complete the registration
     const regRes = await fetch(`${API}/api/auth/register`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
