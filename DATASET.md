@@ -101,10 +101,9 @@ All clips were recorded by the authors for this study; no third-party data is in
 
 ### Why the full raw videos are not public
 
-The raw videos show each signer's face and body, so they identify the person. The volunteers,
-who include both men and women, agreed to take part in the research but not to have their
-recordings published openly, and keeping their identity private is part of that agreement.
-For this reason the complete set of 1,795 videos is not released. Instead, the full dataset is
+The raw videos show each signer's face and body, so they identify the person. The volunteers
+include both men and women, and to protect their privacy the complete set of 1,795 videos is
+not released publicly. Instead, the full dataset is
 shared in de-identified form: the MediaPipe keypoints of every clip, which contain body and hand
 coordinates but no images or faces. These keypoints are exactly the input the models were trained
 and evaluated on, so every result in the paper can be reproduced from them. The 15 sample videos
