@@ -32,6 +32,8 @@ augmentation reaches 88.86%.
   [`models/readable/`](models/readable) (see below).
 - **The complete self-curated dataset** (keypoints of all 1,795 clips as CSV, plus `metadata.csv`)
   is published on Zenodo: [10.5281/zenodo.24916763](https://doi.org/10.5281/zenodo.24916763).
+  The full raw videos are not public, to protect the privacy of the signers; the keypoints are
+  the exact model input, so all results can be reproduced from them (see [DATASET.md](DATASET.md)).
 - Collection protocol, file format and the full class list are in [DATASET.md](DATASET.md).
 
 ## Code Information

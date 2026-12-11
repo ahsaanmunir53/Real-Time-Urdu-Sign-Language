@@ -15,7 +15,8 @@ from 15 different signs) so that reviewers can see the format and quality of the
 | Clips | 1,795 in total (median 58 clips per class) |
 | Signers | 13 volunteers |
 | Format | One video per clip, one folder per word |
-| Consent | All signers gave permission for their recordings to be used and shared for research |
+| Consent | All signers gave informed consent for their recordings to be used for this research |
+| Release | Full raw videos are not public (privacy of the signers); the complete dataset is public as de-identified keypoints |
 
 ## How the data was collected
 
@@ -47,7 +48,7 @@ from 15 different signs) so that reviewers can see the format and quality of the
 ```
 dataset_sample/
 ├── metadata.csv         one row per sample: label (Urdu, Roman, English), files, notes
-├── videos/              S01_acha.mp4 ... S15_ghair_mulki.mp4   (original RGB clips)
+├── videos/              S01_acha.mp4 ... S15_ghair_mulki.mp4   (original RGB clips, shared with the signers' permission)
 └── keypoints/           S01_acha.csv ... S15_ghair_mulki.csv   (30 rows x 258 columns)
 ```
 
@@ -97,6 +98,18 @@ The keypoints of all 1,795 clips are published on Zenodo as CSV:
 - `keypoints/<word>/<word>_NNNN.csv`: one clip, 30 rows x 258 columns, same layout as the sample above.
 
 All clips were recorded by the authors for this study; no third-party data is included.
+
+### Why the full raw videos are not public
+
+The raw videos show each signer's face and body, so they identify the person. The volunteers,
+who include both men and women, agreed to take part in the research but not to have their
+recordings published openly, and keeping their identity private is part of that agreement.
+For this reason the complete set of 1,795 videos is not released. Instead, the full dataset is
+shared in de-identified form: the MediaPipe keypoints of every clip, which contain body and hand
+coordinates but no images or faces. These keypoints are exactly the input the models were trained
+and evaluated on, so every result in the paper can be reproduced from them. The 15 sample videos
+in `dataset_sample/` are included only to show the recording setup and are shared with the
+permission of the signers who appear in them.
 The notebook [`tools/export_dataset_csv.ipynb`](tools/export_dataset_csv.ipynb) produced these files.
 
 ## License
